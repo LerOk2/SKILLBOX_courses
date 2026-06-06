@@ -1,0 +1,44 @@
+.text-block {
+  font-family: "Noto Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 22px;
+  text-decoration: none;
+  text-align: start;
+  text-transform: none;
+  color: rgba(30, 34, 46, 1);
+  background-color: #ffffff;
+}
+.text-block h1 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 46px;
+  text-align: center;
+}
+.text-block h2 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 38px;
+}
+.text-block h3 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+.text-block a {
+  font-weight: 500;
+  text-decoration: underline solid;
+  color: rgba(66, 92, 211, 1);
+}
+.text-block b {
+  font-weight: 700;
+}
+.text-block figcaption {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-transform: uppercase;
+  color: rgba(30, 34, 46, 0.5);
+}
